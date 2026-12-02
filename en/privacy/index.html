@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Privacy policy for the Pryamikom app and website.">
+<title>Privacy policy - Pryamikom</title>
+<link rel="icon" href="../../assets/app-icon.png">
+<link rel="stylesheet" href="../../assets/styles.css">
+<script defer src="../../config.js">
+</script>
+<script defer src="../../assets/main.js">
+</script>
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+<header class="header">
+<div class="wrap header-inner">
+<a class="brand" href="../index.html">
+<img src="../../assets/app-icon.png" alt="">Pryamikom</a>
+<nav class="nav" aria-label="Main navigation">
+<a href="../index.html#about">About</a>
+<a href="../support/">Support</a>
+<a href="../terms/">Terms</a>
+<a href="../privacy/" aria-current="page">Privacy</a>
+</nav>
+<nav class="language" aria-label="Language"><span>Language</span> <a data-language-switch href="../../ru/privacy/" lang="ru" hreflang="ru">RU</a> <a data-language-switch href="./" lang="en" hreflang="en" aria-current="page">EN</a></nav>
+</div>
+</header>
+<main id="content" class="wrap">
+<div class="page-head">
+<span class="eyebrow">Last updated · December 2, 2026</span>
+<h1>Privacy policy</h1>
+<p>For the Pryamikom app and this website.</p>
+</div>
+<div class="page-layout">
+<aside class="toc">
+<strong>Contents</strong>
+<a href="#operator">Operator and purposes</a>
+<a href="#guest">Guest journal</a>
+<a href="#account">Account and walks</a>
+<a href="#permissions">Camera and location</a>
+<a href="#notifications">Reminders and notifications</a>
+<a href="#support">Support requests</a>
+<a href="#security">Security and technical data</a>
+<a href="#providers">Recipients and regions</a>
+<a href="#website">This website</a>
+<a href="#deletion">Deletion and retention</a>
+<a href="#rights">Your rights</a>
+<a href="#age">Age</a>
+<a href="#changes">Changes</a>
+</aside>
+<div class="content">
+<section id="operator">
+<h2>Operator and purposes</h2>
+<p>The operator of the app and website is [OPERATOR NAME]. Contact support: <span data-support-email>Enable JavaScript to see the support email</span>. Data is used to provide requested features, authenticate and sync, protect the service and answer requests.</p>
+</section>
+<section id="guest">
+<h2>Guest journal</h2>
+<p>Guest walks, notes and photos stay on your device and are not sent to the cloud journal. The guest journal is separate from an account and is not automatically transferred. It remains until you clear it.</p>
+</section>
+<section id="account">
+<h2>Account and walks</h2>
+<p>A phone number and password are needed only for an account, not guest mode. You provide them at registration and sign-in; the number is also used to check whether an account exists. Supabase Auth processes the password, user ID and session information. The server stores the number in a technical email-shaped identifier that is not your email address. SMS confirmation and password recovery are unavailable. The password is not stored locally; the session is kept in protected device storage, in Keychain on iOS.</p><p>You create walk titles, dates and times, notes and optionally photos and coordinates for individual moments. Account entries are stored in Supabase to display and sync your journal. An entry is retained until it or the account is deleted.</p><p>Device settings, journal cache and a queue of unsent changes are stored on the device. Successfully sent commands leave the queue; the cache remains for offline use. Previously loaded details are available offline, but not necessarily the entire cloud journal. On iOS the app excludes journal folders from system backup, and Keychain may persist after reinstalling.</p>
+</section>
+<section id="permissions">
+<h2>Camera and location</h2>
+<p>The camera is used at your request. You can also choose a photo through the system picker; on iOS the app receives only the selected image without general photo library access. Denying camera access does not prevent choosing a photo. The app does not use microphone or video. For either source, EXIF, XMP, IPTC and comments are removed from JPEGs up to 2048 pixels. Optionally a moment can include a coordinate, accuracy and capture time. There is no background GPS or route tracking.</p><p>Camera and location are optional; revoke permissions in device settings. Revoking them does not delete saved data: delete the entry or account separately.</p>
+</section>
+<section id="notifications">
+<h2>Reminders and notifications</h2>
+<p>A reminder is local and managed in app Settings. Tip of the day is an optional account push notification. On iOS, delivery stores an APNs token, user ID, installation-secret hash, build type and registration time; the secret stays in Keychain. Supabase processes the subscription and Apple APNs receives the token and notification content for Apple devices.</p><p>Turn off reminders and Tip of the day in app Settings. Turning off tips deletes the current installation’s subscription; deleting the account deletes all its subscriptions. Notification permissions are also managed in device settings.</p><p>Three bundled MP3 tracks play locally and are not sent. The app does not use contacts or microphone; the iOS version does not use HealthKit.</p>
+</section>
+<section id="support">
+<h2>Support requests</h2>
+<p>Gmail is used for support. Mail providers including Google process sender addresses, content, attachments and headers. Correspondence is kept for six months after a request closes and then deleted manually, except for an unresolved dispute or mandatory retention, until resolution or expiry of the required period. Do not send passwords, tokens or unnecessary journal data.</p>
+</section>
+<section id="security">
+<h2>Security and technical data</h2>
+<p>Production data is transmitted over HTTPS, account data is subject to access controls, photos are private and sessions are stored in protected device storage (Keychain on iOS). These measures do not guarantee absolute security.</p><p>Phone numbers and IP addresses are used to derive security identifiers and request counters for registration and number checks. These are not necessarily anonymous. No fixed automatic deletion period for counters is set. Providers may process technical logs, HTTP data and IP addresses for infrastructure and security.</p>
+</section>
+<section id="providers">
+<h2>Recipients and regions</h2>
+<p>Providers are Supabase for authentication, storage and processing, Apple for notifications on Apple devices, GitHub for the website and Google for support email. The Supabase project’s primary storage region is Frankfurt, Germany (eu-central-1). Provider infrastructure and delivery of notifications, the site and email may process data in other countries.</p><p>Relevant terms and policies: <a href="https://supabase.com/privacy">Supabase Privacy</a>, <a href="https://supabase.com/legal/dpa">Supabase DPA</a>, <a href="https://www.apple.com/legal/privacy/">Apple Privacy</a>, <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy</a> and <a href="https://policies.google.com/privacy">Google Privacy</a>.</p>
+</section>
+<section id="website">
+<h2>This website</h2>
+<p>The site is hosted on GitHub Pages and uses no forms, accounts, cookies, localStorage, analytics, third-party embeds or external fonts. GitHub receives IP, browser, request URL, date and HTTP metadata for delivery and security. Store links are opened only when clicked.</p><p>The iOS app has no advertising, analytics or crash-reporting SDKs, IDFA or tracking through App Tracking Transparency.</p>
+</section>
+<section id="deletion">
+<h2>Deletion and retention</h2>
+<p>To delete an account, open Profile → Delete account and confirm. A network connection and successful server response are required; retry after an error. Photos, the account, related walks, moments and subscriptions are deleted; after success the session and account cache on the current device are cleared. The separate guest journal remains and can be cleared via Profile → Clear guest journal.</p><p>Offline entry deletion waits to be sent when connected. Signing out or deleting the app does not delete the cloud account. A partial failure may leave data requiring operator cleanup. Immediate deletion of cache on other devices, backups and logs is not guaranteed.</p><p>Technical logs and backups may remain within the provider’s retention or rotation cycle, depending on plan and settings. See Supabase <a href="https://supabase.com/docs/guides/platform/backups">backups</a> and <a href="https://supabase.com/docs/guides/observability/logs">logs</a>.</p>
+</section>
+<section id="rights">
+<h2>Your rights</h2>
+<p>To the extent applicable law provides, you may request access, correction, deletion, restriction or portability, object to processing, withdraw consent or complain. Contact support: <span data-support-email>Enable JavaScript to see the support email</span>. Only necessary identity verification may be requested; passwords and tokens are never requested.</p>
+</section>
+<section id="age">
+<h2>Age</h2>
+<p>The app is intended for people aged 16 and over, not younger children. Contact support if you learn that a child under 16 is using it.</p>
+</section>
+<section id="changes">
+<h2>Changes</h2>
+<p>The revision date is updated when this policy changes. Material changes will be communicated through available channels in the app or on the website.</p>
+</section>
+</div>
+</div>
+</main>
+<footer class="footer">
+<div class="wrap footer-inner">
+<span>© 2026 Pryamikom. All rights reserved.</span>
+<nav aria-label="Documents">
+<a href="../support/">Support</a>
+<a href="../terms/">Terms</a>
+<a href="../privacy/" aria-current="page">Privacy</a>
+</nav>
+</div>
+</footer>
+</body>
+</html>

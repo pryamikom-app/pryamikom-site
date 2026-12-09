@@ -39,7 +39,8 @@
 <a href="#operator">Operator and purposes</a>
 <a href="#guest">Guest journal</a>
 <a href="#account">Account and walks</a>
-<a href="#permissions">Camera and location</a>
+<a href="#permissions">Camera, microphone and location</a>
+<a href="#video">Video and its storage</a>
 <a href="#notifications">Reminders and notifications</a>
 <a href="#support">Support requests</a>
 <a href="#security">Security and technical data</a>
@@ -57,19 +58,24 @@
 </section>
 <section id="guest">
 <h2>Guest journal</h2>
-<p>Guest walks, notes and photos stay on your device and are not sent to the cloud journal. The guest journal is separate from an account and is not automatically transferred. It remains until you clear it.</p>
+<p>Guest walks, notes, photos, videos and their covers stay on your device and are not sent to the cloud journal. The guest journal is separate from an account and is not automatically transferred. It remains until you clear it.</p>
 </section>
 <section id="account">
 <h2>Account and walks</h2>
-<p>A phone number and password are needed only for an account, not guest mode. You provide them at registration and sign-in; the number is also used to check whether an account exists. Supabase Auth processes the password, user ID and session information. The server stores the number in a technical email-shaped identifier that is not your email address. SMS confirmation and password recovery are unavailable. The password is not stored locally; the session is kept in protected device storage, in Keychain on iOS.</p><p>You create walk titles, dates and times, notes and optionally photos and coordinates for individual moments. Account entries are stored in Supabase to display and sync your journal. An entry is retained until it or the account is deleted.</p><p>Device settings, journal cache and a queue of unsent changes are stored on the device. Successfully sent commands leave the queue; the cache remains for offline use. Previously loaded details are available offline, but not necessarily the entire cloud journal. On iOS the app excludes journal folders from system backup, and Keychain may persist after reinstalling.</p>
+<p>A phone number and password are needed only for an account, not guest mode. You provide them at registration and sign-in; the number is also used to check whether an account exists. Supabase Auth processes the password, user ID and session information. The server stores the number in a technical email-shaped identifier that is not your email address. SMS confirmation and password recovery are unavailable. The password is not stored locally; the session is kept in protected device storage, in Keychain on iOS.</p><p>You create walk titles, dates and times, notes and optionally photos, videos with sound and coordinates for individual moments. Account journal fields, photos and video JPEG covers are stored in Supabase to display and sync the journal. Videos themselves and their sound stay on the device, as described below. An entry is retained until it or the account is deleted.</p><p>Device settings, journal cache and a queue of unsent changes are stored on the device. Successfully sent commands leave the queue; the cache remains for offline use. Previously loaded details are available offline, but not necessarily the entire cloud journal. On iOS the app excludes journal folders from system backup, and Keychain may persist after reinstalling.</p>
 </section>
 <section id="permissions">
-<h2>Camera and location</h2>
-<p>The camera is used at your request. You can also choose a photo through the system picker; on iOS the app receives only the selected image without general photo library access. Denying camera access does not prevent choosing a photo. The app does not use microphone or video. For either source, EXIF, XMP, IPTC and comments are removed from JPEGs up to 2048 pixels. Optionally a moment can include a coordinate, accuracy and capture time. There is no background GPS or route tracking.</p><p>Camera and location are optional; revoke permissions in device settings. Revoking them does not delete saved data: delete the entry or account separately.</p>
+<h2>Camera, microphone and location</h2>
+<p>The camera is used at your request for photos or videos; the microphone records video sound. You can choose a photo or video through the system picker; on iOS the app receives only the selected file without general photo library access. Denying camera access does not prevent choosing from the gallery. EXIF, XMP, IPTC and comments are removed from photo and video-cover JPEGs up to 2048 pixels. Optionally a moment can include a coordinate, accuracy and capture time. There is no background GPS or route tracking.</p><p>Camera, microphone and location are optional; revoke permissions in device settings. Revoking them does not delete saved data: delete the entry or account separately.</p>
+</section>
+<section id="video">
+<h2>Video and its storage</h2>
+<p>Video may contain sound. A copy remains only on the current device, including for accounts; the video is not sent to the server or synced. Only a first-frame JPEG cover is sent to the server for an account journal. Guest videos and covers remain local.</p>
+<p>Original video metadata is not removed when copied and may include dates or coordinates. Deleting or replacing an attachment, or deleting a moment or walk, removes its attached local copy. Successful account deletion clears local account data only on the current device; the guest journal is cleared separately. Signing out does not delete local account files. The selected original in your gallery is not deleted.</p>
 </section>
 <section id="notifications">
 <h2>Reminders and notifications</h2>
-<p>A reminder is local and managed in app Settings. Tip of the day is an optional account push notification. On iOS, delivery stores an APNs token, user ID, installation-secret hash, build type and registration time; the secret stays in Keychain. Supabase processes the subscription and Apple APNs receives the token and notification content for Apple devices.</p><p>Turn off reminders and Tip of the day in app Settings. Turning off tips deletes the current installation’s subscription; deleting the account deletes all its subscriptions. Notification permissions are also managed in device settings.</p><p>Three bundled MP3 tracks play locally and are not sent. The app does not use contacts or microphone; the iOS version does not use HealthKit.</p>
+<p>A reminder is local and managed in app Settings. Tip of the day is an optional account push notification. On iOS, delivery stores an APNs token, user ID, installation-secret hash, build type and registration time; the secret stays in Keychain. Supabase processes the subscription and Apple APNs receives the token and notification content for Apple devices.</p><p>Turn off reminders and Tip of the day in app Settings. Turning off tips deletes the current installation’s subscription; deleting the account deletes all its subscriptions. Notification permissions are also managed in device settings.</p><p>Three bundled MP3 tracks play locally and are not sent. The app does not use contacts; the iOS version does not use HealthKit.</p>
 </section>
 <section id="support">
 <h2>Support requests</h2>
@@ -89,7 +95,7 @@
 </section>
 <section id="deletion">
 <h2>Deletion and retention</h2>
-<p>To delete an account, open Profile → Delete account and confirm. A network connection and successful server response are required; retry after an error. Photos, the account, related walks, moments and subscriptions are deleted; after success the session and account cache on the current device are cleared. The separate guest journal remains and can be cleared via Profile → Clear guest journal.</p><p>Offline entry deletion waits to be sent when connected. Signing out or deleting the app does not delete the cloud account. A partial failure may leave data requiring operator cleanup. Immediate deletion of cache on other devices, backups and logs is not guaranteed.</p><p>Technical logs and backups may remain within the provider’s retention or rotation cycle, depending on plan and settings. See Supabase <a href="https://supabase.com/docs/guides/platform/backups">backups</a> and <a href="https://supabase.com/docs/guides/observability/logs">logs</a>.</p>
+<p>To delete an account, open Profile → Delete account and confirm. A network connection and successful server response are required; retry after an error. Photos, the account, related walks, moments and subscriptions are deleted; after success the session and local account data, including videos, on the current device are cleared. The separate guest journal remains and can be cleared via Profile → Clear guest journal.</p><p>Offline entry deletion waits to be sent when connected. Signing out or deleting the app does not delete the cloud account. A partial failure may leave data requiring operator cleanup. Immediate deletion of cache on other devices, backups and logs is not guaranteed.</p><p>Technical logs and backups may remain within the provider’s retention or rotation cycle, depending on plan and settings. See Supabase <a href="https://supabase.com/docs/guides/platform/backups">backups</a> and <a href="https://supabase.com/docs/guides/observability/logs">logs</a>.</p>
 </section>
 <section id="rights">
 <h2>Your rights</h2>

@@ -29,7 +29,7 @@
 </header>
 <main id="content" class="wrap">
 <div class="page-head">
-<span class="eyebrow">Last updated · December 8, 2026</span>
+<span class="eyebrow">Last updated · December 14, 2026</span>
 <h1>Privacy policy</h1>
 <p>For the Pryamikom app and this website.</p>
 </div>
@@ -66,7 +66,7 @@
 </section>
 <section id="permissions">
 <h2>Camera, microphone and location</h2>
-<p>The camera is used at your request for photos or videos; the microphone records video sound. You can choose a photo or video through the system picker; on iOS the app receives only the selected file without general photo library access. Denying camera access does not prevent choosing from the gallery. EXIF, XMP, IPTC and comments are removed from photo and video-cover JPEGs up to 2048 pixels. Optionally a moment can include a coordinate, accuracy and capture time. There is no background GPS or route tracking.</p><p>Camera, microphone and location are optional; revoke permissions in device settings. Revoking them does not delete saved data: delete the entry or account separately.</p>
+<p>The camera is used at your request for photos or videos; the microphone records video sound. You can choose a photo or video through the system picker; on iOS the app receives only the selected file without general photo library access. Denying camera access does not prevent choosing from the gallery. EXIF, XMP, IPTC and comments are removed from photo and video-cover JPEGs up to 2048 pixels. Optionally a moment can include a coordinate, accuracy and capture time. Depending on your iOS permission, the coordinate may be precise or approximate. In an account journal it is sent to Supabase with the entry and linked to your account; in a guest journal it stays on the device. There is no background GPS or route tracking.</p><p>Camera, microphone and location are optional; revoke permissions in device settings. Revoking them does not delete saved data: delete the entry or account separately.</p>
 </section>
 <section id="video">
 <h2>Video and its storage</h2>
@@ -75,7 +75,7 @@
 </section>
 <section id="notifications">
 <h2>Reminders and notifications</h2>
-<p>A reminder is local and managed in app Settings. Tip of the day is an optional account push notification. On iOS, delivery stores an APNs token, user ID, installation-secret hash, build type and registration time; the secret stays in Keychain. Supabase processes the subscription and Apple APNs receives the token and notification content for Apple devices.</p><p>Turn off reminders and Tip of the day in app Settings. Turning off tips deletes the current installation’s subscription; deleting the account deletes all its subscriptions. Notification permissions are also managed in device settings.</p><p>Three bundled MP3 tracks play locally and are not sent. The app does not use contacts; the iOS version does not use HealthKit.</p>
+<p>A reminder is local and managed in app Settings. Tip of the day is an optional account push notification. On iOS, delivery stores an APNs token, user ID, installation-secret hash, build type and registration time; the secret is stored in Keychain and sent over HTTPS when checking or changing the subscription; the server uses its hash to associate the subscription with the installation. Supabase processes the subscription and Apple APNs receives the token and notification content for Apple devices.</p><p>Turn off reminders and Tip of the day in app Settings. Turning off tips deletes the current installation’s subscription; deleting the account deletes all its subscriptions. Notification permissions are also managed in device settings.</p><p>Three bundled MP3 tracks play locally and are not sent. The app does not use contacts; the iOS version does not use HealthKit.</p>
 </section>
 <section id="support">
 <h2>Support requests</h2>
@@ -91,7 +91,7 @@
 </section>
 <section id="website">
 <h2>This website</h2>
-<p>The site is hosted on GitHub Pages and uses no forms, accounts, cookies, localStorage, analytics, third-party embeds or external fonts. GitHub receives IP, browser, request URL, date and HTTP metadata for delivery and security. Store links are opened only when clicked.</p><p>The iOS app has no advertising, analytics or crash-reporting SDKs, IDFA or tracking through App Tracking Transparency.</p>
+<p>The site is hosted on GitHub Pages and uses no forms, accounts, cookies, localStorage, analytics, third-party embeds or external fonts. GitHub receives IP, browser, request URL, date and HTTP metadata for delivery and security. Store links are opened only when clicked.</p><p>The iOS app has no advertising, analytics or crash-reporting SDKs or IDFA. Data is not used to track your activity across other companies’ apps and websites or for targeted advertising.</p>
 </section>
 <section id="deletion">
 <h2>Deletion and retention</h2>
@@ -103,7 +103,7 @@
 </section>
 <section id="age">
 <h2>Age</h2>
-<p>The app is intended for people aged 16 and over, not younger children. Contact support if you learn that a child under 16 is using it.</p>
+<p>The app is intended for people aged 13 and over, not younger children. Contact support if you learn that a child under 13 is using it.</p>
 </section>
 <section id="changes">
 <h2>Changes</h2>
